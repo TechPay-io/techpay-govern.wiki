@@ -31,7 +31,7 @@ To define such proposal constraints, we introduced the proposal templates. Each 
 
 Some examples of proposals and their templates. The examples are mere example, they do not match to any templates in an actual network.
          
-          General non-executable
+### General non-executable
 
 These proposals aren't executable and are unlikely to break anything. Thus, the requirements shouldn't be very strict:
 
@@ -41,7 +41,7 @@ Examples of proposals for the template:
 
 * Plaintext proposal. The proposal has a list of options for off-chain decisions.
 
-          General call-executable
+### General call-executable
 
 Proposals of this kind may execute arbitrary code. Since they cannot execute code from governance's address, the requirements should be moderately strict:
 
@@ -51,7 +51,7 @@ Examples of proposals for the template:
 
 * Deposit proposal. Gathers funds and allows to transfer them to a specific address during proposal execution.
 
-          General delegatecall-executable
+### General delegatecall-executable
 
 Proposals of this kind may execute arbitrary code on behalf of the governance contract. The requirements must be as strict as possible:
 
@@ -62,7 +62,7 @@ Examples of proposals for the template:
 * Software Upgrade proposal. Upgrade a contract via Upgradeability Proxy. Governance contract should be an admin of the upgradeable contract.
 * Network parameters proposal. Changes one of the network parameters (such as reward rate). Governance contract should be authorized to perform the changes.
 
-          Delegatecall-executable with verified bytecode
+### Delegatecall-executable with verified bytecode
 
 Template uses an additional verifier to check that proposal bytecode matches to a reference (see BytecodeMatcher contract). Since all the proposals of this template have a verified bytecode, the requirements are less strict compared to the template 
 

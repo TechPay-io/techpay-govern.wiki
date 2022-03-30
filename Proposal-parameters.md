@@ -1,4 +1,4 @@
-# Proposal parameters
+## Proposal parameters
 A proposal contract holds proposal parameters. If the proposal is executable, then it also defines an execution code.
 
 Parameters:
